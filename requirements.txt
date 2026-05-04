@@ -1,0 +1,2 @@
+# PyGuard Antivirus — only uses the Python standard library.
+# No extra packages required (tkinter ships with Python 3.x).
