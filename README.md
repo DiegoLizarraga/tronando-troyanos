@@ -1,8 +1,12 @@
-# 🛡 PyGuard Antivirus
+# 🛡 Antivirus creo
 
 Antivirus educativo sencillo escrito en Python que combina **detección por firmas** y **análisis heurístico** con una interfaz gráfica (GUI) basada en Tkinter.
 
-> ⚠️ **Aviso:** Este proyecto es de carácter educativo. No reemplaza a un antivirus comercial.
+<img width="731" height="453" alt="image" src="https://github.com/user-attachments/assets/9c34d536-79b5-4d84-b5fa-ef91eeef0232" />
+
+
+
+> ⚠️ **Aviso:** Este proyecto es de carácter educativo. No reemplaza a un antivirus comercial. porque el creador aparte no sabe como detectar mas virus xd 
 
 ---
 
@@ -88,3 +92,7 @@ Edita `signatures.json` para agregar:
 ## Licencia
 
 MIT
+
+-nose espero aberte ayudado
+
+<img width="240" height="240" alt="lain-serial-experiments-lain" src="https://github.com/user-attachments/assets/496d5555-046c-4a23-a9d9-61967180bccb" />
